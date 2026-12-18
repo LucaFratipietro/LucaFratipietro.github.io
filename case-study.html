@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project title | Your Name</title>
+<meta name="description" content="Case study: one-sentence summary of the project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="site-header">
+    <a class="name" href="index.html">Your Name</a>
+    <nav aria-label="Main">
+      <a href="index.html#projects">All projects</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+</div>
+
+<main class="cs">
+  <div class="wrap">
+    <!-- 1. Title, summary, context line -->
+    <section class="cs-head">
+      <h1>Project title</h1>
+      <p class="summary">One sentence: the question you asked and what you found.</p>
+      <div class="cs-meta">
+        <span>Course project, GEOG 3xx, McGill (or personal project / internship)</span>
+        <span>Role: solo (or describe your part)</span>
+        <span>Tools: ArcGIS Pro, Python</span>
+      </div>
+    </section>
+
+    <!-- 2. Hero map: static image first, interactive map below it -->
+    <figure>
+      <div class="map-ph" role="img" aria-label="Placeholder for hero map">Replace with images/project-hero.png</div>
+      <figcaption>Map title. Source: dataset name, date. Add a legend, scale bar and north arrow in the image itself.</figcaption>
+    </figure>
+
+    <!-- 3. Context -->
+    <section>
+      <h2>The question</h2>
+      <p>What problem were you addressing, and why does it matter to a city or a planner? Two to four sentences.</p>
+    </section>
+
+    <!-- 4. Data -->
+    <section>
+      <h2>Data</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Dataset</th><th>Source</th><th>Year</th></tr></thead>
+          <tbody>
+            <tr><td>Example: Dissemination areas</td><td>Statistics Canada</td><td>2021</td></tr>
+            <tr><td>Example: Parks and green spaces</td><td>Montréal Open Data</td><td>2025</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 5. Methods -->
+    <section>
+      <h2>Method</h2>
+      <p>Describe the main steps in plain language: how you cleaned the data, what tools or geoprocessing you used (buffers, network analysis, spatial joins), and any assumptions you made.</p>
+    </section>
+
+    <!-- 6. Results. Add an ArcGIS Online / StoryMaps embed if you have one. -->
+    <section>
+      <h2>Results</h2>
+      <p>What did the analysis show? Point to one or two maps or charts.</p>
+      <figure>
+        <!-- Replace the src with your embed link, or delete this iframe. -->
+        <iframe class="embed" src="about:blank" title="Interactive map of project results" loading="lazy"></iframe>
+        <figcaption>Interactive map. If it does not load, see the static map above.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 7. Takeaways -->
+    <section>
+      <h2>What a planner could do with this</h2>
+      <p>The practical use of your findings, plus limitations, such as data gaps or things you would do with more time.</p>
+    </section>
+
+    <!-- 8. Links -->
+    <section>
+      <h2>Files and code</h2>
+      <p><a href="#">Download the map (PDF)</a> &nbsp;|&nbsp; <a href="#">View the code on GitHub</a> &nbsp;|&nbsp; <a href="#">Open the StoryMap</a></p>
+    </section>
+  </div>
+</main>
+
+<footer><div class="wrap">© 2026 Your Name. <a href="index.html#projects">Back to all projects</a></div></footer>
+</body>
+</html>
